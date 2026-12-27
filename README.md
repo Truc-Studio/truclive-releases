@@ -12,8 +12,9 @@ Choose your microphone, pick a preset for your flute or voice, and play: noise r
 - **Needs** Windows 10 or 11, 64-bit, a microphone and headphones.
 - **Your recordings stay on your computer**, in `Music\Truc Live`. The [privacy policy](https://truc.studio/en/truclive/privacy/) says what Trúc Live sends, and when.
 - **Pricing** is on [truc.studio](https://truc.studio/en/truclive/#pricing).
+- **Download** the setup file, `TrucLive-<version>-setup.exe`, from [the latest release](https://github.com/lesyhau/truclive-releases/releases/latest). Every feature is free for 30 days on each PC; after that, recording and exporting need a license key.
 
-This repository holds the downloads, not the source code. The first Early Access version is coming soon. To report a problem, use **Help > Report a problem** in the app, or [the form on truc.studio](https://truc.studio/en/report/?app=tructune).
+This repository holds the downloads, not the source code. To report a problem, use **Help > Report a problem** in the app, or [the form on truc.studio](https://truc.studio/en/report/?app=tructune).
 
 ## Tiếng Việt
 
@@ -24,8 +25,9 @@ Chọn micro, chọn preset cho tiếng sáo hoặc giọng hát, rồi chơi: l
 - **Cần có** Windows 10 hoặc 11, 64-bit, một micro và tai nghe.
 - **Bản thu nằm lại trên máy của bạn**, trong `Music\Truc Live`. [Chính sách quyền riêng tư](https://truc.studio/truclive/privacy/) nói rõ Trúc Live gửi gì, và khi nào.
 - **Giá** có trên [truc.studio](https://truc.studio/truclive/#pricing).
+- **Tải về** tệp cài đặt, `TrucLive-<version>-setup.exe`, từ [bản phát hành mới nhất](https://github.com/lesyhau/truclive-releases/releases/latest). Mọi tính năng đều miễn phí trong 30 ngày trên mỗi máy tính; sau đó, thu âm và xuất tệp cần mã giấy phép.
 
-Kho này chứa tệp tải về, không có mã nguồn. Phiên bản Early Access đầu tiên sắp ra mắt. Để báo lỗi, dùng **Trợ giúp > Báo lỗi** trong ứng dụng, hoặc [biểu mẫu trên truc.studio](https://truc.studio/report/?app=tructune).
+Kho này chứa tệp tải về, không có mã nguồn. Để báo lỗi, dùng **Trợ giúp > Báo lỗi** trong ứng dụng, hoặc [biểu mẫu trên truc.studio](https://truc.studio/report/?app=tructune).
 
 ---
 
