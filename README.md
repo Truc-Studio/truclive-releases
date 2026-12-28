@@ -31,4 +31,4 @@ Kho này chứa tệp tải về, không có mã nguồn. Để báo lỗi, dùn
 
 ---
 
-Copyright (C) 2026 Le Sy Hau. All rights reserved. The work of others built into Trúc Live is listed with its licenses in `THIRD-PARTY-NOTICES.txt`, installed beside the app.
+Copyright (C) 2026 Trúc Studio. All rights reserved. The work of others built into Trúc Live is listed with its licenses in `THIRD-PARTY-NOTICES.txt`, installed beside the app.
