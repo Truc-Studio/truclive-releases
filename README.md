@@ -3,6 +3,8 @@
 <p align="center">Live effects, livestreaming and recording for flute players.<br>Hiệu ứng trực tiếp, livestream và thu âm cho người chơi sáo.</p>
 <p align="center"><a href="https://truc.studio/en/truclive/">truc.studio/truclive</a></p>
 
+<p align="center"><img src="screenshot.png" width="860" alt="The Trúc Live window: input, EQ, compressors, color, reverb and delay, and the recorder"></p>
+
 ## English
 
 Choose your microphone, pick a preset for your flute or voice, and play: noise reduction, pitch, EQ, two compressors, reverb and delay are already in place. Twelve presets for sáo trúc, dizi, xiao and voice, and your own.
