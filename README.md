@@ -7,7 +7,7 @@
 
 ## English
 
-Choose your microphone, pick a preset for your flute or voice, and play: noise reduction, pitch, EQ, two compressors, reverb and delay are already in place. Twelve presets for sáo trúc, dizi, xiao and voice, and your own.
+Choose your microphone, pick a preset for your flute or voice, and play: noise reduction, pitch, EQ, two compressors, reverb and delay are already in place. Seventeen presets for sáo trúc, dizi, xiao and voice, and your own.
 
 - **Livestream:** send the mix to OBS Studio through the [Trúc Live source for OBS](https://github.com/Truc-Studio/truclive-obs), or to any audio output. The flute and the backing track stay in step.
 - **Record** takes over a backing track (an audio file, or the computer's sound), line them up, and export to WAV.
@@ -20,7 +20,7 @@ This repository holds the downloads, not the source code. To report a problem, u
 
 ## Tiếng Việt
 
-Chọn micro, chọn preset cho tiếng sáo hoặc giọng hát, rồi chơi: lọc tiếng ồn, cao độ, EQ, hai compressor, reverb và delay đã được sắp sẵn. Mười hai preset cho sáo trúc, sáo dizi, tiêu và giọng hát, cùng preset của riêng bạn.
+Chọn micro, chọn preset cho tiếng sáo hoặc giọng hát, rồi chơi: lọc tiếng ồn, cao độ, EQ, hai compressor, reverb và delay đã được sắp sẵn. Mười bảy preset cho sáo trúc, sáo dizi, tiêu và giọng hát, cùng preset của riêng bạn.
 
 - **Livestream:** gửi bản phối tới OBS Studio qua [nguồn Trúc Live cho OBS](https://github.com/Truc-Studio/truclive-obs), hoặc tới một đầu ra âm thanh bất kỳ. Tiếng sáo và nhạc nền luôn khớp nhau.
 - **Thu âm** các bản thu trên nhạc nền (một tệp âm thanh, hoặc âm thanh của máy), căn khớp chúng, rồi xuất ra WAV.
